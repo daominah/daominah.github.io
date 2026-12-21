@@ -1,4 +1,4 @@
-// CardDatabase was updated at 2026-12-20T17:05:39+07:00
+// CardDatabase was updated at 2026-12-21T18:40:18+07:00
 // by github.com/daominah/yugioh_card_editor_database/cmd/add-card-password
 const CardDatabase = [
 	{
@@ -58425,7 +58425,7 @@ const CardDatabase = [
 		"CardNameEN": "Ancient Gear Factory",
 		"CardType": "Spell",
 		"CardSubtype": "SpellNormal",
-		"CardEffect": "Reveal 1 Level 5 or higher \"Ancient Gear\" monster from your hand, then banish a number of \"Ancient Gear\" monsters from your Graveyard, whose combined Levels are double the revealed monster's, and if you do, if you Normal Summon the revealed monster this turn, you must Normal Smmon it without Tributing.",
+		"CardEffect": "Reveal 1 Level 5 or higher \"Ancient Gear\" monster from your hand, then banish a number of \"Ancient Gear\" monsters from your Graveyard, whose combined Levels are double the revealed monster's, and if you do, if you Normal Summon the revealed monster this turn, you must Normal Summon it without Tributing.",
 		"CardArt": "",
 		"MonsterAttribute": "",
 		"MonsterType": "",
