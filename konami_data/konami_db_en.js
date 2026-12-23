@@ -1,4 +1,4 @@
-// CardDatabase was updated at 2026-12-22T18:11:35+07:00
+// CardDatabase was updated at 2026-12-23T18:21:06+07:00
 // by github.com/daominah/yugioh_card_editor_database/cmd/add-card-password
 const CardDatabase = [
 	{
@@ -379597,7 +379597,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Funny Dark Rabbit",
-		"CardNameEN": "",
+		"CardNameEN": "Funny Dark Rabbit",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "This card is treated as a Toon monster while \"Toon World\" is on the field. After you Normal or Special Summon this card, you can Normal Summon 1 monster that mentions \"Toon World\" during your Main Phase this turn, in addition to your Normal Summon/Set (you can only gain this effect once per turn). Once per turn, during your Main Phase: You can take 1 \"Toon\" Field or Continuous Spell from your Deck and either add it to your hand or place it face-up on your field.",
@@ -379624,7 +379624,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Animimicat",
-		"CardNameEN": "",
+		"CardNameEN": "Animimicat",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "This card is treated as a Toon monster while \"Toon World\" is on the field. During the Main Phase (Quick Effect): You can Tribute 1 monster (if you control \"Toon World\", you can Tribute 1 monster your opponent controls instead), and if you do, Special Summon 1 monster that mentions \"Toon World\" from your hand or Deck, ignoring its Summoning conditions. You can only use this effect of \"Animimicat\" once per turn.",
@@ -379651,7 +379651,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Evil Box",
-		"CardNameEN": "",
+		"CardNameEN": "Evil Box",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "This card is treated as a Toon monster while \"Toon World\" is on the field. If this card is in your hand and you control \"Toon World\": You can Special Summon this card, then you can add to your hand or Set 1 \"Toon\" Trap from your Deck. You can only use this effect of \"Evil Box\" once per turn. Once per turn (Quick Effect): You can target 1 card in either GY; place it on the bottom of the Deck.",
@@ -379678,7 +379678,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Dark-Eyes Illusionist Faceless Mage",
-		"CardNameEN": "",
+		"CardNameEN": "Dark-Eyes Illusionist Faceless Mage",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card battles a monster, neither can be destroyed by that battle. You can discard this card, then activate 1 of these effects (but you can only use each effect of \"Dark-Eyes Illusionist Faceless Mage\" once per turn);\n● Place 1 \"Mind Scan\" from your hand or Deck, face-up on your field.\n● Add 1 other monster that mentions \"Toon World\" from your GY to your hand, then you can Special Summon it, ignoring its Summoning conditions.",
@@ -379705,7 +379705,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Blue-Eyes Toon Ultimate Dragon",
-		"CardNameEN": "",
+		"CardNameEN": "Blue-Eyes Toon Ultimate Dragon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterFusion",
 		"CardEffect": "\"Blue-Eyes Toon Dragon\" + 2 Toon monsters\nMust be Special Summoned (from your Extra Deck) by shuffling the above cards from your hand, field, and/or GY into the Deck/Extra Deck. Your Toon monsters can attack directly. Once per turn, during your Main Phase: You can add 1 \"Toon\" card, or 1 card that mentions a \"Toon\" card by name, from your GY to your hand. If your Toon monster is attacked, during damage calculation: You can banish it until the end of the Damage Step.",
@@ -379734,7 +379734,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Perfect Toon World",
-		"CardNameEN": "",
+		"CardNameEN": "Perfect Toon World",
 		"CardType": "Spell",
 		"CardSubtype": "SpellField",
 		"CardEffect": "This card's name becomes \"Toon World\" while in the Field Zone. Once per turn, during your Main Phase: You can add 1 \"Toon\" card, or 1 card that mentions a \"Toon\" card by name, from your Deck to your hand. You can only use this effect of \"Perfect Toon World\" thrice per turn. If another card's effect activates, at the start of its resolution, you can banish 1 Toon monster you control until immediately after that effect resolves (each unique original monster name can only be banished once per turn, by you, by this effect of \"Perfect Toon World\").",
@@ -379761,7 +379761,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Mind Scan",
-		"CardNameEN": "",
+		"CardNameEN": "Mind Scan",
 		"CardType": "Trap",
 		"CardSubtype": "TrapContinuous",
 		"CardEffect": "While you have a \"Toon\" card in your field or GY, your opponent must keep their hand revealed, also you can look at their Set cards at any time. If you have a Toon monster and a \"Toon\" Spell in your field and/or GY: You can declare 1 card name (you cannot declare a name whose effect has been activated in a current Chain); until the end of this turn while this card is face-up, negate the activated effects of cards with that original name. You can only use this effect of \"Mind Scan\" once per turn.",
@@ -379788,7 +379788,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Terracottan",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Terracottan",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is in your hand: You can target 1 \"Witchcrafter\" card in your GY, except \"Witchcrafter Terracottan\"; add it to your hand, and if you do, Special Summon this card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except \"Witchcrafter\" monsters. During your Main Phase: You can Fusion Summon 1 \"Witchcrafter\" Fusion Monster from your Extra Deck, using monsters from your hand or field. You can only use each effect of \"Witchcrafter Terracottan\" once per turn.",
@@ -379815,7 +379815,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Marka",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Marka",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "You can Tribute this card from your hand or field; add 1 \"Witchcrafter\" Field or Continuous Spell from your Deck to your hand. If a face-up \"Witchcrafter\" monster(s) you control leaves the field by an opponent's card effect, while this card is in your GY (except during the Damage Step): You can Special Summon this card (but banish it when it leaves the field), and if you do, Tribute 1 monster your opponent controls. You can only use each effect of \"Witchcrafter Marka\" once per turn.",
@@ -379842,7 +379842,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Madame Rilliona",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Madame Rilliona",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterFusion",
 		"CardEffect": "\"Witchcrafter Madame Verre\" + 2 Spellcaster monsters\nIf this card is Fusion Summoned: You can Special Summon up to 3 Level 7 or lower \"Witchcrafter\" monsters with different Attributes from your hand and/or Deck, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Fusion Monsters. During your End Phase, if this card is in your GY: You can reveal 1 Spell in your hand; Special Summon this card in Defense Position. You can only use each effect of \"Witchcrafter Madame Rilliona\" once per turn.",
@@ -379869,7 +379869,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Pupils",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Pupils",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterFusion",
 		"CardEffect": "1 \"Witchcrafter\" monster + 1 Spellcaster monster\nDuring the Main or Battle Phase (Quick Effect): You can activate 1 of these effects;\n● Add 1 \"Witchcrafter\" Spell from your Deck to your hand.\n● Reveal 1 \"Witchcrafter\" Normal or Quick-Play Spell in your hand; apply that card's activation effect.\nDuring your End Phase: You can return 1 of your banished \"Witchcrafter\" cards to the GY. You can only use each effect of \"Witchcrafter Pupils\" once per turn.",
@@ -379896,7 +379896,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Celebration",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Celebration",
 		"CardType": "Spell",
 		"CardSubtype": "SpellQuickPlay",
 		"CardEffect": "Activate 1 of these effects;\n● Destroy 1 \"Witchcrafter\" monster you control and 1 card your opponent controls.\n● Fusion Summon 1 \"Witchcrafter\" Fusion Monster from your Extra Deck, by shuffling Spellcaster monsters from your GY or banishment into the Deck.\nDuring your End Phase, if this card is in your GY and you control a \"Witchcrafter\" monster: You can add this card to your hand. You can only use 1 \"Witchcrafter Celebration\" effect per turn, and only once that turn.",
@@ -379923,7 +379923,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Walpurgis",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Walpurgis",
 		"CardType": "Spell",
 		"CardSubtype": "SpellField",
 		"CardEffect": "During your Main Phase: You can add 1 \"Witchcrafter\" monster from your Deck to your hand, then discard 1 card. You can only use this effect of \"Witchcrafter Walpurgis\" once per turn. During your turn, if a \"Witchcrafter\" monster you control would discard to activate an effect, you can send 1 \"Witchcrafter\" Spell/Trap from your Deck to the GY instead, except \"Witchcrafter Walpurgis\".",
@@ -379950,7 +379950,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Witchcrafter Distortion",
-		"CardNameEN": "",
+		"CardNameEN": "Witchcrafter Distortion",
 		"CardType": "Trap",
 		"CardSubtype": "TrapCounter",
 		"CardEffect": "When a Spell/Trap Card, or monster effect, is activated while you control a Level 5 or higher \"Witchcrafter\" monster: Negate the activation, and if you do, destroy that card. If this card is in your GY, except the turn it was sent there: You can banish it; add 1 Level 5 or higher Spellcaster monster from your Deck to your hand, then discard 1 card. You can only use each effect of \"Witchcrafter Distortion\" once per turn.",
@@ -379977,7 +379977,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Unchained Oni of Shara",
-		"CardNameEN": "",
+		"CardNameEN": "Unchained Oni of Shara",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "During the Main Phase (Quick Effect): You can discard this card; Special Summon 1 Fiend monster from your hand, then destroy 1 card you control. If a card(s) on the field is destroyed by card effect (except the effect of \"Unchained Oni of Shara\") or by battle, while this card is in your GY: You can add this card to your hand or Special Summon it, but place it on the bottom of the Deck when it leaves the field. You can only use each effect of \"Unchained Oni of Shara\" once per turn.",
@@ -380004,7 +380004,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Unchained Oni of Shyma",
-		"CardNameEN": "",
+		"CardNameEN": "Unchained Oni of Shyma",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal Summoned: You can Special Summon 1 Level 4 or lower \"Unchained\" monster from your Deck, except \"Unchained Oni of Shyma\", then destroy 1 card you control, also you cannot Special Summon for the rest of this turn, except Fiend monsters. If this card on the field is destroyed by card effect, except \"Unchained Oni of Shyma\", or by battle: You can Special Summon 1 \"Unchained\" monster from your hand or Deck, except \"Unchained Oni of Shyma\". You can only use each effect of \"Unchained Oni of Shyma\" once per turn.",
@@ -380031,7 +380031,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Unchained Zealot - Kamra",
-		"CardNameEN": "",
+		"CardNameEN": "Unchained Zealot - Kamra",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is in your hand: You can target up to 3 cards you control; destroy them, Special Summon this card, then you can apply any of these effects in sequence (once each), based on the original types of those destroyed cards.\n● Monster: Draw 1 card.\n● Spell: Change 1 monster's battle position.\n● Trap: Destroy 1 other card on the field.\nIf this card on the field is destroyed by card effect: You can destroy all monsters on the field. You can only use each effect of \"Unchained Zealot - Kamra\" once per turn.",
@@ -380058,7 +380058,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Unchained Firelord of Yama",
-		"CardNameEN": "",
+		"CardNameEN": "Unchained Firelord of Yama",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterLink",
 		"CardEffect": "2+ monsters, including an \"Unchained Soul\" monster\nDuring your End Phase: You can target up to 2 Fiend monsters in your GY that were destroyed this turn; Special Summon them, but for each one, as long as it remains face-up in your Monster Zone, you cannot Special Summon, except Fiend monsters. If this card on the field would be destroyed by battle or card effect, you can destroy 1 other face-up card on either field instead. You can only use each effect of \"Unchained Firelord of Yama\" once per turn.",
@@ -380090,7 +380090,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Unchained Soul of Abominable Rage",
-		"CardNameEN": "",
+		"CardNameEN": "Unchained Soul of Abominable Rage",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterLink",
 		"CardEffect": "2+ monsters, including a Fiend monster\nIf your opponent Special Summons a monster(s) face-up (except during the Damage Step): You can target 1 of them; destroy 1 Fiend monster you control, and if you do, negate the targeted monster's effects until the end of this turn. When a monster effect is activated on the field and you control a Link-4 or higher \"Unchained\" Link Monster (Quick Effect): You can banish this card from your GY; destroy the monster that activated its effect. You can only use each effect of \"Unchained Soul of Abominable Rage\" once per turn.",
@@ -380121,7 +380121,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Reincarnation of the Unchained",
-		"CardNameEN": "",
+		"CardNameEN": "Reincarnation of the Unchained",
 		"CardType": "Spell",
 		"CardSubtype": "SpellContinuous",
 		"CardEffect": "When this card is activated: You can add 1 \"Abomination's Prison\", or 1 \"Unchained\" Spell, except \"Reincarnation of the Unchained\", from your Deck to your hand. Once per turn: You can target up to 3 \"Unchained\" cards in your GY, except \"Reincarnation of the Unchained\"; shuffle them into the Deck, then you can destroy other cards you control up to the number shuffled. You can only activate 1 \"Reincarnation of the Unchained\" per turn.",
@@ -380148,7 +380148,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Unchained Hunger",
-		"CardNameEN": "",
+		"CardNameEN": "Unchained Hunger",
 		"CardType": "Trap",
 		"CardSubtype": "TrapNormal",
 		"CardEffect": "Target 2 face-up monsters anywhere on the field, including an \"Unchained Soul\" Link Monster you control; immediately after this effect resolves, Link Summon 1 Fiend Link Monster using only those 2 monsters. If this Set card is destroyed by card effect: You can Special Summon 1 \"Unchained\" monster from your Deck. You can only use each effect of \"Unchained Hunger\" once per turn.",
@@ -383404,7 +383404,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet Revelator Nefertari",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet Revelator Nefertari",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: You can send it to the GY; show up to 2 Normal Monster Cards from your hand, Deck, face-up field, and/or GY, then Set that many \"Zenet\" Spells from your Deck. During your opponent's turn (Quick Effect): You can banish this card from your GY; equip 1 Normal Monster from your GY to 1 Ritual Monster you control as an Equip Spell. You can only use each effect of \"Zenet Revelator Nefertari\" once per turn.",
@@ -383431,7 +383431,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet Revelator Amenhotep",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet Revelator Amenhotep",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: You can send it to the GY; show up to 2 Normal Monster Cards from your hand, Deck, face-up field, and/or GY, then Set that many \"Zenet\" Traps from your Deck. You can banish this card from your GY, then target up to 3 Normal Monsters in your GY; shuffle them into the Deck. You can only use each effect of \"Zenet Revelator Amenhotep\" once per turn.",
@@ -383458,7 +383458,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet-Nakhte Sphinx",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet-Nakhte Sphinx",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterRitual",
 		"CardEffect": "You can Ritual Summon this card with a \"Zenet\" card. Unaffected by your opponent's activated effects, while equipped with an Equip Card. You can only use each of the following effects of \"Zenet-Nakhte Sphinx\" once per turn. You can discard this card; add 1 \"Zenet\" card from your Deck to your hand, except \"Zenet-Nakhte Sphinx\". (Quick Effect): You can send 1 face-up Normal Monster Card you control to the GY; change as many monsters your opponent controls as possible to face-down Defense Position, then you can Special Summon 1 Normal Monster from your GY.",
@@ -383485,7 +383485,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Tau-Zenet Adjat",
-		"CardNameEN": "",
+		"CardNameEN": "Tau-Zenet Adjat",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterRitual",
 		"CardEffect": "You can Ritual Summon this card with a \"Zenet\" card. Cannot be destroyed by card effects, while equipped with an Equip Card. You can only use each of the following effects of \"Tau-Zenet Adjat\" once per turn. You can discard this card; send 1 \"Zenet\" card from your Deck to the GY, except \"Tau-Zenet Adjat\". (Quick Effect): You can send up to 3 face-up Normal Monster Cards you control to the GY, then target that many cards your opponent controls; return them to the hand, then you can Special Summon 1 Normal Monster from your GY.",
@@ -383512,7 +383512,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet-Mose Nekhbet",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet-Mose Nekhbet",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterRitual",
 		"CardEffect": "You can Ritual Summon this card with a \"Zenet\" card. Cannot be destroyed by battle, while equipped with an Equip Card. You can only use each of the following effects of \"Zenet-Mose Nekhbet\" once per turn. You can discard this card; add 1 \"Zenet\" card from your GY to your hand, except \"Zenet-Mose Nekhbet\". (Quick Effect): You can Special Summon 1 face-up Normal Monster Card from your Spell \u0026 Trap Zone, and if you do, equip this card you control to it as an Equip Spell that gives it 2500 ATK.",
@@ -383539,7 +383539,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Pere-Zenet Em Heru",
-		"CardNameEN": "",
+		"CardNameEN": "Pere-Zenet Em Heru",
 		"CardType": "Spell",
 		"CardSubtype": "SpellField",
 		"CardEffect": "Once per turn: You can Ritual Summon 1 \"Zenet\" Ritual Monster from your hand or GY, by sending Normal Monster Cards with different names from your hand, Deck, and/or face-up field to the GY whose total Levels equal or exceed its Level, then you can equip 1 Normal Monster from your GY to it as an Equip Spell. If you Special Summon a non-Token Normal Monster(s) (except during the Damage Step): You can draw 1 card. You can only use this effect of \"Pere-Zenet Em Heru\" once per turn.",
@@ -383566,7 +383566,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet Per Aarkh",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet Per Aarkh",
 		"CardType": "Spell",
 		"CardSubtype": "SpellNormal",
 		"CardEffect": "Add 1 \"Zenet\" monster from your Deck to your hand. If you discard a \"Zenet\" Ritual Monster(s) while this card is in your GY (except during the Damage Step): You can banish this card; Special Summon 1 non-Effect Fusion Monster from your Extra Deck with ATK less than or equal to the discarded monster's ATK (it is treated as a Normal Monster Card), but it cannot attack directly this turn, also you cannot activate monster effects for the rest of this turn, except Zombie monsters. You can only use each effect of \"Zenet Per Aarkh\" once per turn.",
@@ -383593,7 +383593,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Return Journey to the Light \"Zenet\"",
-		"CardNameEN": "",
+		"CardNameEN": "Return Journey to the Light \"Zenet\"",
 		"CardType": "Spell",
 		"CardSubtype": "SpellNormal",
 		"CardEffect": "Show 2 or 3 Normal Monster Cards in your hand, Deck, face-up field, and/or GY, apply the appropriate effect based on the number shown, then if you showed a card in your hand by this effect, you can draw 1 card.\n● 2: Special Summon 1 Level 8 or lower non-Effect Fusion Monster from your Extra Deck as a Normal Monster Card.\n● 3: Special Summon 1 \"Zenet\" monster from your Deck or 1 Normal Monster from your GY.\nYou can only activate 1 \"Return Journey to the Light \"Zenet\"\" per turn.",
@@ -383620,7 +383620,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Amduat Zenet",
-		"CardNameEN": "",
+		"CardNameEN": "Amduat Zenet",
 		"CardType": "Trap",
 		"CardSubtype": "TrapNormal",
 		"CardEffect": "Ritual Summon 1 \"Zenet\" Ritual Monster from your hand or GY, by sending Normal Monster Cards with different names from your hand, Deck, and/or face-up field to the GY whose total Levels equal or exceed its Level, then you can equip 1 Normal Monster from your GY to it as an Equip Spell. If a Normal Monster Card(s) you control would be destroyed by battle or card effect, you can banish this card from your GY instead. You can only activate 1 \"Amduat Zenet\" per turn.",
@@ -383647,7 +383647,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet Cataract",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet Cataract",
 		"CardType": "Trap",
 		"CardSubtype": "TrapNormal",
 		"CardEffect": "Choose a number of your opponent's Main Monster Zones equal to the number of Normal Monsters and \"Zenet\" Ritual Monsters you control; this turn, the first activated monster effect in each of those zones is negated. If the total ATK of all Normal Monster Cards you control is more than 3000: You can banish this card from your GY, then target 1 monster your opponent controls; send it to the GY. You can only use each effect of \"Zenet Cataract\" once per turn.",
@@ -383674,7 +383674,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Zenet Thunder Fall",
-		"CardNameEN": "",
+		"CardNameEN": "Zenet Thunder Fall",
 		"CardType": "Trap",
 		"CardSubtype": "TrapCounter",
 		"CardEffect": "When your opponent activates a Spell/Trap Card and you control a Normal Monster or a \"Zenet\" Ritual Monster: Negate the activation, and if you do, destroy that card. If the total ATK of all Normal Monster Cards you control is more than 3000: You can banish this card from your GY; Set 1 \"Zenet\" Spell/Trap from your Deck or GY, except \"Zenet Thunder Fall\". You can only use each effect of \"Zenet Thunder Fall\" once per turn.",
@@ -383701,7 +383701,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Cielo, the Veil of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Cielo, the Veil of Raise Moon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "When you draw this card: You can reveal it; Special Summon this card. If this card is in your hand: You can place 1 other card from your hand or face-up field on the bottom of the Deck; Special Summon this card. During the Main Phase (Quick Effect): You can draw 1 card. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them. You can only use this effect of \"Cielo, the Veil of Raise Moon\" once per turn.",
@@ -383728,7 +383728,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Carol, the Elegance of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Carol, the Elegance of Raise Moon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "You can Normal Summon this card without Tributing, but its original ATK becomes 700. When you draw this card: You can reveal it; Special Summon this card. If this card is Normal or Special Summoned from the hand: You can draw 1 card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except LIGHT Xyz Monsters. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them.",
@@ -383755,7 +383755,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Lapi, the Wings of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Lapi, the Wings of Raise Moon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "When you draw this card: You can reveal it; Special Summon this card. If this card is Normal or Special Summoned from the hand: You can draw 1 card, also you cannot Special Summon from the Extra Deck for the rest of this turn, except LIGHT Xyz Monsters. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them. Once per opponent's turn, you can (Quick Effect): Immediately after this effect resolves, Xyz Summon 1 Rank 7 LIGHT Xyz Monster.",
@@ -383782,7 +383782,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Sharna, the Blade of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Sharna, the Blade of Raise Moon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "When you draw this card: You can reveal it; Special Summon this card. If you do: You can target 1 monster your opponent controls; place it on the bottom of the Deck. You can discard this card; draw 1 card. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them. You can only use this effect of \"Sharna, the Blade of Raise Moon\" once per turn.",
@@ -383809,7 +383809,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Kulshe, the Beacon of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Kulshe, the Beacon of Raise Moon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "When you draw this card: You can reveal it; Special Summon this card. If you do: You can target 1 Spell/Trap your opponent controls; place it on the bottom of the Deck. You can discard this card; draw 1 card. You cannot add cards from the Main Deck to your hand the turn you activate this effect, except by drawing them. You can only use this effect of \"Kulshe, the Beacon of Raise Moon\" once per turn.",
@@ -383836,7 +383836,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Squeeze, the New Moon of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Squeeze, the New Moon of Raise Moon",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "You cannot add cards from the Main Deck to your hand during the Duel you activate this card's effect, except by drawing them. (Quick Effect): You can discard this card, then activate 1 of these effects (but you can only use each effect of \"Squeeze, the New Moon of Raise Moon\" once per turn);\n● This turn, each time a card(s) is added to your opponent's hand, except by drawing it, draw 1 card, also you cannot Special Summon from the Extra Deck until the end of the next turn after this effect resolves, except Rank 7 Xyz Monsters.\n● Draw 1 card.",
@@ -383863,7 +383863,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Cielo, the Night Sky of Raise Moon - No More Bets!",
-		"CardNameEN": "",
+		"CardNameEN": "Cielo, the Night Sky of Raise Moon - No More Bets!",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterXyz",
 		"CardEffect": "2 Level 7 \"Raise Moon\" monsters\nCannot be used as material for a Fusion, Xyz, or Link Summon. Gains these effects while in the Extra Monster Zone.\n● Unaffected by other cards' effects.\n● When your opponent's activated card or effect that includes an effect that adds a card(s) from the Deck to the hand resolves, you can make that effect become \"Draw 1 card\".\n● Once per turn (Quick Effect): You can detach 1 material from this card; draw 1 card.\nIf this card in your possession is sent to your GY by an opponent's card: You can draw 1 card.",
@@ -383890,7 +383890,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Squeeze, the Full Moon of Raise Moon - JACKPOT!",
-		"CardNameEN": "",
+		"CardNameEN": "Squeeze, the Full Moon of Raise Moon - JACKPOT!",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterXyz",
 		"CardEffect": "2+ Level 7 monsters\nYour opponent's monsters cannot target monsters for attacks, except this one. If this card is Xyz Summoned, or a monster(s) is Special Summoned from the hand (except during the Damage Step): You can detach any number of materials from this card; place that many cards your opponent controls on the bottom of the Deck in any order. You can only use this effect of \"Squeeze, the Full Moon of Raise Moon - JACKPOT!\" once per turn. Each time an opponent's card(s) is moved out of the Main Deck by an opponent's card, except by drawing it: You can attach the top card of your opponent's Deck to this card.",
@@ -383917,7 +383917,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Stars of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "Stars of Raise Moon",
 		"CardType": "Spell",
 		"CardSubtype": "SpellNormal",
 		"CardEffect": "Place 1 \"Raise Moon\" card from your Deck on top of your Deck, except \"Stars of Raise Moon\" (each unique card name can only be placed once per turn, by you, by this effect of \"Stars of Raise Moon\"), also for the rest of this turn after this card resolves, neither player can add cards from their Main Deck to their hand, except by drawing them. You can banish this card from your GY, then activate 1 of these effects;\n● Each player draws 1 card.\n● If you control a Spellcaster \"Raise Moon\" Xyz Monster: Draw 1 card.",
@@ -383944,7 +383944,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Raise Moon - The City that Never Sleeps",
-		"CardNameEN": "",
+		"CardNameEN": "Raise Moon - The City that Never Sleeps",
 		"CardType": "Spell",
 		"CardSubtype": "SpellContinuous",
 		"CardEffect": "The first time each Level 7 \"Raise Moon\" monster you control would be destroyed by card effect each turn, it is not destroyed. Once per turn: You can activate 1 of these effects;\n● Place 1 card from your hand on the top or bottom of the Deck, then draw 1 card.\n● If you control a Spellcaster \"Raise Moon\" Xyz Monster: Draw 1 card.\nOnce per turn, during the End Phase: Shuffle all \"Raise Moon\" cards from your GY and banishment into the Deck.",
@@ -383971,7 +383971,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "The Bright Lights of Raise Moon",
-		"CardNameEN": "",
+		"CardNameEN": "The Bright Lights of Raise Moon",
 		"CardType": "Trap",
 		"CardSubtype": "TrapNormal",
 		"CardEffect": "Special Summon 1 \"Raise Moon\" Xyz Monster from your Extra Deck, and if you do, attach this card to it, then you can shuffle all \"Raise Moon\" cards from your GY into the Deck. You can banish this card from your GY; draw 1 card. You can only use this effect of \"The Bright Lights of Raise Moon\" once per turn. You cannot add cards from the Main Deck to your hand during the Duel you activate either of this card's effects, except by drawing them.",
@@ -383998,7 +383998,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Hollows",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Hollows",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 1 card from the top of your Deck. You can only use each of the following effects of \"Trirealm Rift Hollows\" once per turn. If this card is in your hand and you control no monsters: You can Special Summon this card. During your Main Phase: You can add up to 2 of your face-down banished \"Trirealm Rift\" monsters with different names to your hand, except \"Trirealm Rift Hollows\", also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn.",
@@ -384025,7 +384025,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Heavens",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Heavens",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 2 cards from the top of your Deck. You can only use each of the following effects of \"Trirealm Rift Heavens\" once per turn. If this card is in your hand and you control a \"Trirealm Rift\" monster: You can Special Summon this card. During your Main Phase: You can add up to 2 of your face-down banished \"Trirealm Rift\" Spells/Traps with different names to your hand, also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn.",
@@ -384052,7 +384052,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Blizzards",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Blizzards",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 3 cards from the top of your Deck. You can only use each of the following effects of \"Trirealm Rift Blizzards\" once per turn. If this card is in your hand and your opponent controls more monsters than you do: You can Special Summon this card. During your Main Phase: You can Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters, also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn.",
@@ -384079,7 +384079,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Blaze",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Blaze",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 4 cards from the top of your Deck. You can only use each of the following effects of \"Trirealm Rift Blaze\" once per turn. If your opponent Special Summons a monster(s) (except during the Damage Step): You can Special Summon this card from your hand. During your opponent's Main Phase (Quick Effect): You can Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters, also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn.",
@@ -384106,7 +384106,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Havocs",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Havocs",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 5 cards from the top of your Deck. You can reveal this card in your hand; banish this card (face-down), and if you do, add 1 of your face-down banished \"Trirealm Rift\" cards to your hand, except a Level 5 monster. You can only use this effect of \"Trirealm Rift Havocs\" once per turn. Once per turn, when your opponent activates a monster effect (Quick Effect): You can shuffle 1 of your face-down banished \"Trirealm Rift\" monsters with the same Attribute as that monster into the Deck, and if you do, negate that activation.",
@@ -384133,7 +384133,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Gorging Gorge",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Gorging Gorge",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 6 cards from the top of your Deck. During the Main Phase (Quick Effect): You can reveal this card in your hand; banish this card (face-down), and if you do, Special Summon 1 of your face-down banished \"Trirealm Rift\" monsters, except a Level 6 monster. You can only use this effect of \"Trirealm Rift Gorging Gorge\" once per turn. Other \"Trirealm Rift\" cards you control cannot be destroyed by your opponent's card effects, also your opponent cannot target them with card effects.",
@@ -384160,7 +384160,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Savage Storms",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Savage Storms",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 7 cards from the top of your Deck. (Quick Effect): You can reveal this card and 1 \"Trirealm Rift\" card in your hand; banish both those cards (face-down), and if you do, draw 2 cards. You can only use this effect of \"Trirealm Rift Savage Storms\" once per turn. Once per turn (Quick Effect): You can shuffle 1 of your face-down banished \"Trirealm Rift\" monsters into the Deck, then you can shuffle 1 monster your opponent controls with the same Attribute as that monster into the Deck.",
@@ -384187,7 +384187,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Darkness",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Darkness",
 		"CardType": "Monster",
 		"CardSubtype": "MonsterEffect",
 		"CardEffect": "If this card is Normal or Special Summoned: Banish (face-down) 8 cards from the top of your Deck. Gains effects based on the number of face-down banished cards.\n● 10+: Cannot be destroyed by battle.\n● 20+: Once per turn (Quick Effect): You can target 1 card on the field; destroy it.\n● 30+: Once per turn, during your opponent's End Phase: You can add 1 of your face-down banished cards to your hand.\n● 40+: Skip the Draw Phase.",
@@ -384214,7 +384214,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Delectation",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Delectation",
 		"CardType": "Spell",
 		"CardSubtype": "SpellContinuous",
 		"CardEffect": "Activate this card by banishing (face-down) 5 cards from your GY and/or the top of your Deck. During your Main Phase, you can Normal Summon 1 \"Trirealm Rift\" monster in addition to your Normal Summon/Set (you can only gain this effect once per turn). During your Main Phase: You can banish (face-down) 1 \"Trirealm Rift\" monster you control whose original Level is 4 or lower, and if you do, Special Summon 1 of your face-down banished Level 5 or higher \"Trirealm Rift\" monsters. You can only use this effect of \"Trirealm Rift Delectation\" once per turn.",
@@ -384241,7 +384241,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Vilvortex",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Vilvortex",
 		"CardType": "Spell",
 		"CardSubtype": "SpellField",
 		"CardEffect": "Activate this card by banishing (face-down) 5 cards from your GY and/or the top of your Deck. During your Main Phase: You can add 1 of your face-down banished \"Trirealm Rift\" cards to your hand, except \"Trirealm Rift Vilvortex\". You can only use this effect of \"Trirealm Rift Vilvortex\" once per turn. During your turn, while you control a Level 5 or higher \"Trirealm Rift\" monster and have no cards in your Deck, your opponent cannot activate cards or effects.",
@@ -384268,7 +384268,7 @@ const CardDatabase = [
 	},
 	{
 		"CardName": "Trirealm Rift Verdict",
-		"CardNameEN": "",
+		"CardNameEN": "Trirealm Rift Verdict",
 		"CardType": "Trap",
 		"CardSubtype": "TrapContinuous",
 		"CardEffect": "If your opponent Normal or Special Summons a monster(s) (except during the Damage Step): You can target 1 of them; choose 1 of your face-down banished \"Trirealm Rift\" monsters with the same Attribute, and either add it to your hand or Special Summon it (you cannot choose monsters with that same Attribute by this effect of \"Trirealm Rift Verdict\" again this turn), also you cannot activate non-\"Trirealm Rift\" cards or effects for the rest of this turn. While you have no cards in your Deck, once per battle, during damage calculation, if your \"Trirealm Rift\" monster battles an opponent's monster: You can change the ATK of that opponent's monster to 0.",
