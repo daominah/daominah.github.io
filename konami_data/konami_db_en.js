@@ -1,4 +1,4 @@
-// CardDatabase was updated at 2026-12-25T18:32:27+07:00
+// CardDatabase was updated at 2026-12-26T18:00:42+07:00
 // by github.com/daominah/yugioh_card_editor_database/cmd/add-card-password
 const CardDatabase = [
 	{
